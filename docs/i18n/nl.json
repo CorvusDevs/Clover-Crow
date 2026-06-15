@@ -108,5 +108,17 @@
   "w2_d": "Geen accounts, geen telemetrie, geen cloud. Uw bekeken draden, filters en voorkeuren staan volledig op uw apparaat.",
   "w2_t": "Geen gegevensverzameling",
   "w3_d": "Belangrijk: bevat alle getallen uit de bron exact: 32. In 32 niet-Nederlandse talen vertaalbaar, in-app wisselbaar, onafhankelijk van uw systeemtaal.",
-  "w3_t": "Volledig gelokaliseerd"
+  "w3_t": "Volledig gelokaliseerd",
+  "row8_t": "Zijbalk bord",
+  "row8_d": "Een uitklarende rail voor elk bord voor wisselen met één tik, afgestemd op uw thema en altijd op één tik afstand.",
+  "row9_t": "Afbeeldingen",
+  "row9_d": "Open de afbeeldingen van een draad in een volschermweergave en veeg ze in volgorde door.",
+  "row10_t": "Antwoord zonder te openen",
+  "row10_d": "Reageer op een draad rechtstreeks vanuit de index of catalogus en post zonder deze te openen.",
+  "row11_t": "Regex-filters",
+  "row11_d": "Verberg berichten die overeenkomen met uw eigen regelmatige uitdruktingsregels voor naam, onderwerp, commentaar en bestandsnaam.",
+  "row12_t": "Relatieve tijdstippen",
+  "row12_d": "Toon relatieve tijden zoals 5 minuten geleden in plaats van volledige datumstempels, live bijgewerkt terwijl je leest.",
+  "row13_t": "Toetsenbordnavigatie",
+  "row13_d": "Bladwissel tussen antwoorden met J en K en navigeer door draads zonder de muis te gebruiken."
 }

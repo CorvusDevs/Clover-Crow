@@ -108,5 +108,17 @@
   "w2_d": "Tiada akaun, tiada pengumpulan maklumat, tiada awan. Benang, penapis, dan keutamaan yang anda tonton serta suka disimpan sepenuhnya di peranti anda.",
   "w2_t": "Tiada Pengumpulan Data",
   "w3_d": "Terdalam dalam 32 bahasa bukan Inggeris, boleh ditukar dalam aplikasi dan tidak bergantung pada bahasa sistem anda.",
-  "w3_t": "Penuh tempatan"
+  "w3_t": "Penuh tempatan",
+  "row8_t": "Panel Sidebar",
+  "row8_d": "Kereta sisi yang boleh ditarik keluar untuk setiap papan, membolehkan penukaran dengan satu tap, bertema selaras dengan kulit anda dan sentiasa berada dalam satu tap.",
+  "row9_t": "Galeri Imej",
+  "row9_d": "Buka imej dalam benang dalam pelayar penuh dan geser melalui setiap satu mengikut urutan.",
+  "row10_t": "Balas Tanpa Membuka",
+  "row10_d": "Tukar balasan pada benang secara terus dari indeks atau katalog dan hantar tanpa membukanya.",
+  "row11_t": "Pemfilteran Regex",
+  "row11_d": "Sembunyikan siaran yang sepadan dengan peraturan regular expression anda sendiri merangkumi nama, tajuk, komen, dan nama fail.",
+  "row12_t": "Masa Relatif",
+  "row12_d": "Tunjukkan masa relatif seperti 5 minit lalu bukannya cap tarikh penuh, dikemas kini secara langsung semasa anda membaca.",
+  "row13_t": "Navigasi Papan Kekunci",
+  "row13_d": "Lompat antara balasan dengan J dan K dan bergerak melalui benang tanpa menyentuh tetikus."
 }

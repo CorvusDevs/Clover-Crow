@@ -108,5 +108,17 @@
   "w2_d": "Ingen konti, ingen telemetry, ingen sky. De overvågede tråde, filtre og præferencer gemmes udelukkende på dit enhed.",
   "w2_t": "Ingen dataopsamling",
   "w3_d": "Vælg mellem 32 oversættelser, som du kan skifte mellem i appen, uafhængigt af dit system sprog.",
-  "w3_t": "Fuldt lokaliseret"
+  "w3_t": "Fuldt lokaliseret",
+  "row8_t": "Sidepanel",
+  "row8_d": "En udtræksliste for hvert bræt, der giver én-klik-skift, er temet til at matche dit skin og altid kun et klik væk.",
+  "row9_t": "Billedegalleri",
+  "row9_d": "Åbn trådens billeder i en fuldskærmsviser og swipe gennem dem alle i rækkefølge.",
+  "row10_t": "Svar uden at åbne",
+  "row10_d": "Klik på  for at svare på en tråd direkte fra indexet eller kataloget og post uden at åbne den.",
+  "row11_t": "Regex-filtre",
+  "row11_d": "Skjul indlæg, der matcher dine egne regex-regler over navn, emne, kommentar og filnavn.",
+  "row12_t": "Relativt tidsstempel",
+  "row12_d": "Vis relative tider som 5 minutter siden i stedet for fulde datoer, opdateret live, mens du læser.",
+  "row13_t": "Tastaturnavigation",
+  "row13_d": "Spring mellem svar med J og K og naviger gennem tråde uden at røre musen."
 }

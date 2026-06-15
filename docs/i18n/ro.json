@@ -108,5 +108,17 @@
   "w2_d": "Fără conturi, fără telemetrie, fără cloud. Poveștile urmărite, filtrele și preferințele dumneavoastră sunt stocate integral pe dispozitivul dumneavoastră.",
   "w2_t": "Colectare zero date",
   "w3_d": "Acesta este un scurt descriere a unei funcții, tradusă în 32 de limbi, cu opțiune de comutare în aplicație, independentă de limba sistemului.",
-  "w3_t": "Complet localizat"
+  "w3_t": "Complet localizat",
+  "row8_t": "Bară laterală a panoului",
+  "row8_d": "O rail de derulare pentru fiecare tablou, pentru comutarea cu un singur tap, cu o temă care se potrivește pielii tale și mereu la un tap distanță.",
+  "row9_t": "Galerie Imagini",
+  "row9_d": "Deschideți imaginile unui fir într-un vizualizator pe ecran întreg și glisați prin fiecare imagine în ordine.",
+  "row10_t": "Răspunde fără a deschide",
+  "row10_d": "Apăsați pe răspuns într-un filă direct din index sau catalog și postați fără a-l deschide.",
+  "row11_t": "Filtre Regex",
+  "row11_d": "Ascunde postările care corespund regulilor tale de expresie regulată pentru nume, subiect, comentariu și nume de fișier.",
+  "row12_t": "Timestampe relative",
+  "row12_d": "Arată timpuri relative, cum ar fi acum 5 minute, în loc de date complete, actualizate în timp real pe măsură ce citiți.",
+  "row13_t": "Navigare cu tastatura",
+  "row13_d": "Navigați între răspunsuri cu J și K și parcurgeți firele de discuții fără a atinge mouse-ul."
 }

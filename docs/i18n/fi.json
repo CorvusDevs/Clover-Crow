@@ -108,5 +108,17 @@
   "w2_d": "Tilaa, telemetriaa tai pilvipalveluita ei ole; seurattavat ketjut, suodattimet ja asetukset sijaitsevat kokonaan laitteellasi.",
   "w2_t": "Nollaa tiedonkeruu",
   "w3_d": "Käännös on saatavilla 32 eri kielellä, jotka voit vaihtaa sovelluksen sisällä riippumatta järjestelmäkielistäsi.",
-  "w3_t": "Koko kieliä"
+  "w3_t": "Koko kieliä",
+  "row8_t": "Laudan sivupalkki",
+  "row8_d": "Kaikkien laudojen vetolaukku yhden napautuksen vaihtoon, teemattu ihosi mukaisesti ja aina yhden napautuksen päässä.",
+  "row9_t": "Kuva-galleria",
+  "row9_d": "Avaa ketjun kuvat koko näytön katseluun ja selaa ne järjestyksessä.",
+  "row10_t": "Vastaa ilman avautumista",
+  "row10_d": "Vastaa viestiin, joka on suoraan indekseistä tai kataloogista, ja julkaise se avaamatta sitä.",
+  "row11_t": "Regex-suodattimet",
+  "row11_d": "Piilota viestit, jotka vastaavat omia säännösiisi nimessä, aiheessa, kommentissa ja tiedostonimessä.",
+  "row12_t": "Suhteelliset aikaleimat",
+  "row12_d": "Näytä suhteelliset ajat, kuten \"5 minuuttia sitten\", sen sijaan, että käytettäisiin täyksiä päivämääriä, ja päivitä ne reaaliajassa lukemisen aikana.",
+  "row13_t": "Näppäimistönavigaatio",
+  "row13_d": "Vaihda vastauksia J-näppäimellä ja K-näppäimellä ja siirry lankoja läpi hiiren koskematta."
 }

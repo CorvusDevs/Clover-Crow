@@ -108,5 +108,17 @@
   "w2_d": "Nessun account, nessuna telemetria, nessuna cloud: i tuoi thread seguiti, i filtri e le preferenze risiedono interamente sul tuo dispositivo.",
   "w2_t": "Raccolta dati zero",
   "w3_d": "Questa descrizione è stata tradotta in 32 lingue non inglesi, con un'opzione di cambio lingua disponibile nell'applicazione e indipendente dalla lingua del sistema.",
-  "w3_t": "Localizzazione completa"
+  "w3_t": "Localizzazione completa",
+  "row8_t": "Barra laterale della griglia",
+  "row8_d": "Una barra laterale estensibile per ogni tavola, con un tema che corrisponde alla tua skin, sempre a portata di un tocco.",
+  "row9_t": "Galleria Immagini",
+  "row9_d": "Apri le immagini di un thread in un visualizzatore a schermo intero e scorri in ordine tutte le immagini.",
+  "row10_t": "Risposta senza aprire",
+  "row10_d": "Rispondi a un thread direttamente dall'indice o dal catalogo e pubblica senza aprirlo.",
+  "row11_t": "Filtri Regex",
+  "row11_d": "Nascondi i post che corrispondono alle tue regole di espressioni regolari per nome, oggetto, commento e nome file.",
+  "row12_t": "Timestampi relativi",
+  "row12_d": "Mostra i tempi relativi come 5 minuti fa invece delle date complete, aggiornati in tempo reale mentre leggi.",
+  "row13_t": "Navigazione da tastiera",
+  "row13_d": "Spostati tra le risposte con J e K e scorri i thread senza toccare il mouse."
 }

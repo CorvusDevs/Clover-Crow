@@ -108,5 +108,17 @@
   "w2_d": "Sem contas, sem telemetria, sem nuvem: suas threads, filtros e preferências assistidas residem inteiramente no seu dispositivo.",
   "w2_t": "Coleta zero de dados",
   "w3_d": "Traduzido para 32 idiomas, alternável no aplicativo, independente do idioma do sistema.",
-  "w3_t": "Totalmente localizado"
+  "w3_t": "Totalmente localizado",
+  "row8_t": "Barra Lateral do Tabuleiro",
+  "row8_d": "Uma barra lateral deslizante para cada tabuleiro, permitindo troca com um toque, com tema que combina com sua aparência e sempre a um toque de distância.",
+  "row9_t": "Galeria de Imagens",
+  "row9_d": "Abra as imagens de um tópico em um visualizador em tela cheia e deslize por todas elas em ordem.",
+  "row10_t": "Responder sem abrir",
+  "row10_d": "Toque em responder em um tópico diretamente do índice ou catálogo e poste sem abri-lo.",
+  "row11_t": "Filtros Regex",
+  "row11_d": "Oculte posts que correspondem às suas próprias regras de expressão regular em nome, assunto, comentário e nome de arquivo.",
+  "row12_t": "Timestampos Relativos",
+  "row12_d": "Exiba tempos relativos, como \"há 5 minutos\" em vez de carimbos de data completos, atualizados em tempo real conforme você lê.",
+  "row13_t": "Navegação pelo teclado",
+  "row13_d": "Navegue entre as respostas com J e K e percorra os threads sem precisar usar o mouse."
 }

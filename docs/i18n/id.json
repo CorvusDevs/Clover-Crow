@@ -108,5 +108,17 @@
   "w2_d": "Tidak ada akun, tidak ada telemetri, tidak ada cloud. Thread yang Anda pantau, filter, dan preferensi Anda sepenuhnya tersimpan di perangkat Anda.",
   "w2_t": "Pengumpulan data nol",
   "w3_d": "Penting: sertakan setiap angka dari sumber secara tepat: 32. Diterjemahkan ke 32 wilayah non-Inggris yang dapat diubah dalam aplikasi, independen dari bahasa sistem Anda.",
-  "w3_t": "Lokalisasi penuh"
+  "w3_t": "Lokalisasi penuh",
+  "row8_t": "Panel Sidebar",
+  "row8_d": "Relai geser keluar untuk setiap papan, memungkinkan peralihan dengan satu sentuhan, bertema sesuai tampilan Anda, dan selalu hanya satu sentuhan jauh.",
+  "row9_t": "Galeri Gambar",
+  "row9_d": "Buka gambar dalam thread di pemutar layar penuh dan geser melalui semuanya secara berurutan.",
+  "row10_t": "Balas Tanpa Membuka",
+  "row10_d": "Balas pada thread langsung dari indeks atau katalog dan posting tanpa membukanya.",
+  "row11_t": "Filter Regex",
+  "row11_d": "Sembunyikan postingan yang sesuai dengan aturan ekspresi reguler Anda sendiri di bidang nama, subjek, komentar, dan nama file.",
+  "row12_t": "Waktu Relatif",
+  "row12_d": "Tampilkan durasi relatif seperti 5 menit yang lalu alih-alih cap waktu lengkap, diperbarui secara langsung saat Anda membaca.",
+  "row13_t": "Navigasi Keyboard",
+  "row13_d": "Lompat antar balasan menggunakan J dan K, dan gerakkan melalui thread tanpa menyentuh mouse."
 }

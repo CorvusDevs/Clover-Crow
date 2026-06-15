@@ -108,5 +108,17 @@
   "w2_d": "Ingen kontoer, ingen telemetri, ingen sky. De trådene du ser, filtreringene og foretrukningene dine er helt på enheten din.",
   "w2_t": "Innsamling av null data",
   "w3_d": "Viktig: 32 språk som ikke er engelsk, som kan skiftes i appen og som er uavhengig av ditt system språk.",
-  "w3_t": "Fullstendig lokalisert"
+  "w3_t": "Fullstendig lokalisert",
+  "row8_t": "Sidepanel",
+  "row8_d": "En uttrekkbar rail for hvert brett for bytte med ett trykk, temet for å matche ditt utseende og alltid et trykk unna.",
+  "row9_t": "Bildesamling",
+  "row9_d": "Åpne bilder i en tråd i en fullskjermseer og sveip gjennom alle i rekkefølge.",
+  "row10_t": "Svar uten å åpne",
+  "row10_d": "Hit svar på en tråd direkte fra indeks eller katalog og publiser uten å åpne den.",
+  "row11_t": "Regex-filtre",
+  "row11_d": "Skjul innlegg som matcher dine egne regulære uttrykksregler for navn, emne, kommentar og filnavn.",
+  "row12_t": "Relativt tidsstempel",
+  "row12_d": "Vis relative tider som 5 minutter siden i stedet for komplette datoer, oppdatert live mens du leser.",
+  "row13_t": "Tastaturnavigasjon",
+  "row13_d": "Hopp mellom svar med J og K og naviger gjennom tråder uten å bruke musen."
 }

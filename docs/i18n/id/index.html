@@ -110,6 +110,20 @@ window.__corvusAppsPromise=fetch('https://corvusdevs.github.io/apps.json',{cache
  <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png">
  <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
  <style>
+        /* ac-no-horizontal-scroll v1 */
+        html, body {
+            overflow-x: clip;
+            max-width: 100%;
+        }
+        img, video, iframe {
+            max-width: 100%;
+            height: auto;
+        }
+        pre, table {
+            max-width: 100%;
+            overflow-x: auto;
+        }
+
  :root {
  --bg: #0a0b08;
  --surface: #121410;
@@ -420,7 +434,57 @@ window.__corvusAppsPromise=fetch('https://corvusdevs.github.io/apps.json',{cache
  .fade-in { transition: none; }
  }
  .corvus-carousel:has(.corvus-carousel__track:empty) { display: none; }
- </style>
+ 
+        /* ac-nav-hamburger v1 */
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: 1px solid var(--border, rgba(255,255,255,0.12));
+            border-radius: 8px;
+            color: var(--text, #e8e8ed);
+            cursor: pointer;
+            padding: 8px;
+            align-items: center;
+            justify-content: center;
+        }
+        .nav-toggle svg { display: block; }
+        .nav-brand { flex-shrink: 0; }
+        @media (max-width: 720px) {
+            .nav-toggle { display: inline-flex; }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                background: var(--bg, rgba(10,10,12,0.95));
+                border-top: 1px solid var(--border, rgba(255,255,255,0.08));
+                border-bottom: 1px solid var(--border, rgba(255,255,255,0.08));
+                padding: 4px 24px 8px;
+                margin: 0;
+                list-style: none;
+                gap: 0;
+                -webkit-backdrop-filter: saturate(180%) blur(20px);
+                backdrop-filter: saturate(180%) blur(20px);
+            }
+            .nav-links li { width: 100%; }
+            .nav-links li a {
+                display: block;
+                padding: 14px 0;
+                border-top: 1px solid var(--border, rgba(255,255,255,0.08));
+            }
+            .nav-links li:first-child a { border-top: 0; }
+            body.nav-open .nav-links { display: flex; }
+            body.nav-open .nav-toggle { background: var(--surface, rgba(255,255,255,0.06)); }
+        }
+
+        /* ac-footer-mobile v1 */
+        @media (max-width: 720px) {
+            body { min-height: 0; }
+            footer { padding-bottom: 24px; padding-top: 24px; }
+        }
+</style>
 </head>
 <body>
 
@@ -431,7 +495,7 @@ window.__corvusAppsPromise=fetch('https://corvusdevs.github.io/apps.json',{cache
  Corvus<span>Devs</span>
  </a>
  <div style="display:flex;align-items:center;">
- <ul class="nav-links">
+ <!-- ac-nav-hamburger v2 --><button class="nav-toggle" aria-label="Menu" aria-expanded="false" onclick="var o=document.body.classList.toggle('nav-open');this.setAttribute('aria-expanded',o);event.stopPropagation();"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button><script>(function(){document.addEventListener("click",function(e){if(!document.body.classList.contains("nav-open"))return;var n=document.querySelector("nav");if(n&&!n.contains(e.target)){document.body.classList.remove("nav-open");var b=document.querySelector(".nav-toggle");if(b)b.setAttribute("aria-expanded","false");}});})();</script><ul class="nav-links">
  <li><a href="#features" data-i18n="nav_features">Fitur</a></li>
  <li><a href="#how" data-i18n="nav_how">Cara kerjanya</a></li>
  <li><a href="mailto:corvusdevs@outlook.com" data-i18n="nav_contact">Kontak</a></li>
@@ -538,6 +602,30 @@ window.__corvusAppsPromise=fetch('https://corvusdevs.github.io/apps.json',{cache
  <div class="feature-row fade-in">
  <div class="feature-row__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 2"/></svg></div>
  <div class="feature-row__body"><h3 data-i18n="row7_t">Update Terbaru</h3><p data-i18n="row7_d">Lembar selamat datang yang muncul pada peluncuran pertama setelah setiap pembaruan menampilkan perubahan terbaru, dengan label BARU pada pengaturan yang baru ditambahkan.</p></div>
+ </div>
+ <div class="feature-row fade-in">
+ <div class="feature-row__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg></div>
+ <div class="feature-row__body"><h3 data-i18n="row8_t">Panel Sidebar</h3><p data-i18n="row8_d">Relai geser keluar untuk setiap papan, memungkinkan peralihan dengan satu sentuhan, bertema sesuai tampilan Anda, dan selalu hanya satu sentuhan jauh.</p></div>
+ </div>
+ <div class="feature-row fade-in">
+ <div class="feature-row__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></div>
+ <div class="feature-row__body"><h3 data-i18n="row9_t">Galeri Gambar</h3><p data-i18n="row9_d">Buka gambar dalam thread di pemutar layar penuh dan geser melalui semuanya secara berurutan.</p></div>
+ </div>
+ <div class="feature-row fade-in">
+ <div class="feature-row__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg></div>
+ <div class="feature-row__body"><h3 data-i18n="row10_t">Balas Tanpa Membuka</h3><p data-i18n="row10_d">Balas pada thread langsung dari indeks atau katalog dan posting tanpa membukanya.</p></div>
+ </div>
+ <div class="feature-row fade-in">
+ <div class="feature-row__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+ <div class="feature-row__body"><h3 data-i18n="row11_t">Filter Regex</h3><p data-i18n="row11_d">Sembunyikan postingan yang sesuai dengan aturan ekspresi reguler Anda sendiri di bidang nama, subjek, komentar, dan nama file.</p></div>
+ </div>
+ <div class="feature-row fade-in">
+ <div class="feature-row__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v5h5"/><path d="M3.05 13A9 9 0 1 0 6 5.3L3 8"/><polyline points="12 7 12 12 15 15"/></svg></div>
+ <div class="feature-row__body"><h3 data-i18n="row12_t">Waktu Relatif</h3><p data-i18n="row12_d">Tampilkan durasi relatif seperti 5 menit yang lalu alih-alih cap waktu lengkap, diperbarui secara langsung saat Anda membaca.</p></div>
+ </div>
+ <div class="feature-row fade-in">
+ <div class="feature-row__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h0M10 10h0M14 10h0M18 10h0M8 14h8"/></svg></div>
+ <div class="feature-row__body"><h3 data-i18n="row13_t">Navigasi Keyboard</h3><p data-i18n="row13_d">Lompat antar balasan menggunakan J dan K, dan gerakkan melalui thread tanpa menyentuh mouse.</p></div>
  </div>
  </div>
  </section>

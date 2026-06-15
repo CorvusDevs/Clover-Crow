@@ -108,5 +108,17 @@
   "w2_d": "Nincs fiók, nincs telemetria, nincs felhő: a megfigyelt szálak, szűrők és beállítások teljes egészében az eszközén tárolódnak.",
   "w2_t": "Adatgyűjtés nélkül",
   "w3_d": "A funkció leírása 32 nem angol nyelvre fordítva, az alkalmazáson belül váltva, függetlenül a rendszer nyelvétől.",
-  "w3_t": "Teljesen lokalizált"
+  "w3_t": "Teljesen lokalizált",
+  "row8_t": "Oldalsáv",
+  "row8_d": "Minden tábla kiemelhető sávjával egy kattintásos váltáshoz, a bőrének megfelelő témával, mindig egy ujjnyira elérhető.",
+  "row9_t": "Képgaléria",
+  "row9_d": "Nyissa meg a szál képeit egy teljes képernyős nézőben, és csúsztassa végig őket sorban.",
+  "row10_t": "Nyitás nélküli válasz",
+  "row10_d": "Kattintson a Válasz gombra egy szálnál közvetlenül az indexből vagy katalógusból, és tegye közzé anélkül, hogy megnyitná.",
+  "row11_t": "Reguláris kifejezés szűrők",
+  "row11_d": "Saját reguláris kifejezés szabályainak megfelelő bejegyzések elrejtése a név, tárgy, hozzászólás és fájlnév alapján.",
+  "row12_t": "Relatív időbélyegek",
+  "row12_d": "Jelöld meg a relatív időket, például a 5 perccel ezelőttet a teljes dátumhelyett, frissítve élesben az olvasás közben.",
+  "row13_t": "Billentyűzetes navigáció",
+  "row13_d": "A J és a K billentyűvel ugorjon a válaszok között, és érintse meg az egér nélkül a szálakat."
 }

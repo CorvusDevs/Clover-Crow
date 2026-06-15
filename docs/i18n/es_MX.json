@@ -108,5 +108,17 @@
   "w2_d": "Sin cuentas, sin telemetría y sin la nube; sus hilos, filtros y preferencias guardados viven totalmente en su dispositivo.",
   "w2_t": "Recopilación cero de datos",
   "w3_d": "Traducido a 32 idiomas no ingleses, conmutables dentro de la aplicación e independientes del idioma de su sistema.",
-  "w3_t": "Localizado completamente"
+  "w3_t": "Localizado completamente",
+  "row8_t": "Barra lateral del tablero",
+  "row8_d": "Un carril deslizante para cada tablero para cambiar con un solo toque, con un tema que se adapta a tu apariencia y siempre a un toque de distancia.",
+  "row9_t": "Galería de imágenes",
+  "row9_d": "Abra las imágenes de un hilo en un visor de pantalla completa y deslice para verlas todas en orden.",
+  "row10_t": "Responder sin abrir",
+  "row10_d": "Pulse la respuesta en un hilo directamente desde el índice o el catálogo y publique sin abrirlo.",
+  "row11_t": "Filtros de Expresiones Regulares",
+  "row11_d": "Oculte publicaciones que coincidan con sus propias reglas de expresión regular en nombre, asunto, comentario y nombre de archivo.",
+  "row12_t": "Marcas de tiempo relativas",
+  "row12_d": "Muestra tiempos relativos como hace 5 minutos en lugar de fechas completas, actualizados en vivo mientras lees.",
+  "row13_t": "Navegación con el teclado",
+  "row13_d": "Navegue entre las respuestas con J y K y desplácese por los hilos sin tocar el ratón."
 }

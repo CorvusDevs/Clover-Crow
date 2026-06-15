@@ -108,5 +108,17 @@
   "w2_d": "Inga konton, ingen telemetri, ingen molnet. Dina övervakade trådar, filter och preferenser finns helt på din enhet.",
   "w2_t": "Ingen datainsamling",
   "w3_d": "Översätt till 32 icke-engelska språk, växlingsbart i appen, oberoende av ditt system språk.",
-  "w3_t": "Fullständigt lokaliserad"
+  "w3_t": "Fullständigt lokaliserad",
+  "row8_t": "Sidofält",
+  "row8_d": "En utdragbar räls för varje bräda för växling med ett enda klick, med ett tema som matchar din skin och alltid ett klick bort.",
+  "row9_t": "Bildgalleri",
+  "row9_d": "Öppna bilder från ett tråd i en helskärmsvisare och svep igenom dem i ordning.",
+  "row10_t": "Svara utan att öppna",
+  "row10_d": "Svara på en tråd direkt från indexet eller katalogen och posta utan att öppna den.",
+  "row11_t": "Regex-filtrar",
+  "row11_d": "Dölj inlägg som matchar dina egna regelbaserade uttryck för namn, ämne, kommentar och filnamn.",
+  "row12_t": "Relativa tidsstämplar",
+  "row12_d": "Visa relativ tid som \"för 5 minuter sedan\" istället för fulla datumstämpel, uppdaterat i realtid när du läser.",
+  "row13_t": "Tangentbordsnavigering",
+  "row13_d": "Hoppa mellan svar med J och K och navigera genom trådar utan att använda musen."
 }

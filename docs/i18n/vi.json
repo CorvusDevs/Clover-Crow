@@ -108,5 +108,17 @@
   "w2_d": "Không có tài khoản, không có telemetry, không có đám mây. Các luồng, bộ lọc và tùy chọn bạn theo dõi được lưu hoàn toàn trên thiết bị của bạn.",
   "w2_t": "Thu thập dữ liệu bằng 0",
   "w3_d": "Dịch sang 32 ngôn ngữ phi tiếng Anh, có thể chuyển đổi ngay trong ứng dụng và độc lập với ngôn ngữ hệ thống của bạn.",
-  "w3_t": "Đã bản địa hóa hoàn toàn"
+  "w3_t": "Đã bản địa hóa hoàn toàn",
+  "row8_t": "Thanh bên",
+  "row8_d": "Thanh trượt bên ngoài cho từng bảng để chuyển đổi chỉ với một cú chạm, được tùy chỉnh theo giao diện của bạn và luôn chỉ cách đó một cú chạm.",
+  "row9_t": "Galeri hình ảnh",
+  "row9_d": "Mở hình ảnh của một luồng trong trình xem toàn màn hình và vuốt qua từng hình theo thứ tự.",
+  "row10_t": "Trả lời mà không cần mở",
+  "row10_d": "Phản hồi trực tiếp vào một luồng từ mục lục hoặc danh mục và đăng mà không cần mở nó.",
+  "row11_t": "Bộ lọc Regex",
+  "row11_d": "Ẩn các bài đăng khớp với quy tắc biểu thức chính quy của riêng bạn trên tên, chủ đề, bình luận và tên tệp.",
+  "row12_t": "Thời gian tương đối",
+  "row12_d": "Hiển thị thời gian tương đối như \"5 phút trước\" thay vì dấu thời gian đầy đủ, được cập nhật trực tiếp khi bạn đọc.",
+  "row13_t": "Điều hướng bàn phím",
+  "row13_d": "Di chuyển giữa các phản hồi bằng J và K và duyệt qua các luồng mà không cần chạm vào chuột."
 }

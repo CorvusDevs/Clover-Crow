@@ -108,5 +108,17 @@
   "w2_d": "Hesap yok, telemetri yok, bulut yok; izlediğiniz başlıklar, filtreler ve tercihler tamamen cihazınızda saklanır.",
   "w2_t": "Sıfır veri toplama",
   "w3_d": "Açılır menüde seçilebilen, sistem dilinden bağımsız olarak 32 farklı dile çevrilen özellik açıklaması.",
-  "w3_t": "Tamamen yerelleştirildi"
+  "w3_t": "Tamamen yerelleştirildi",
+  "row8_t": "Yan Panel",
+  "row8_d": "Tüm paneller için tek dokunuşla geçiş sağlayan, temanızla eşleşen ve her zaman bir dokunuş uzaktaki kaydırılabilir yan panel.",
+  "row9_t": "Galeri",
+  "row9_d": "Bir konunun resimlerini tam ekran görüntüleyicide açın ve sırayla hepsini kaydırarak görüntüleyin.",
+  "row10_t": "Açmadan Cevapla",
+  "row10_d": "İndex veya kataloğdan gelen bir konuya doğrudan yanıt verip, açmadan gönderin.",
+  "row11_t": "Regex Filtreleri",
+  "row11_d": "Kendi düzenli ifade kuralınızla eşleşen gönderileri gizleyin. Bu kural, ad, konu, yorum ve dosya adı alanlarını kapsar.",
+  "row12_t": "Göreceli Zaman Damgaları",
+  "row12_d": "Gösterilen zamanları tam tarih damgaları yerine, örneğin \"5 dakika önce\" gibi göreceli zamanlar olarak gösterir; okurken canlı olarak güncellenir.",
+  "row13_t": "Klavye ile gezinme",
+  "row13_d": "J ve K tuşları ile yanıtlar arasında geçiş yapın ve fareye dokunmadan konuşturma akışlarını gezin."
 }

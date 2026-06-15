@@ -108,5 +108,17 @@
   "w2_d": "Aucun compte, aucune télémétrie, aucun cloud : vos fils surveillés, filtres et préférences sont entièrement stockés sur votre appareil.",
   "w2_t": "Aucune collecte de données",
   "w3_d": "Traduit en 32 langues non anglaises, basculable dans l'application, indépendant de la langue de votre système.",
-  "w3_t": "Localisé entièrement"
+  "w3_t": "Localisé entièrement",
+  "row8_t": "Barre latérale du tableau",
+  "row8_d": "Un rail coulissant pour chaque tableau, permettant un changement en un seul clic, personnalisé selon votre thème et toujours à portée de doigt.",
+  "row9_t": "Galerie d'images",
+  "row9_d": "Ouvrez les images d'un fil dans un visualiseur plein écran et faites défiler chacune d'elles dans l'ordre.",
+  "row10_t": "Répondre sans ouvrir",
+  "row10_d": "Répondez à un fil de discussion directement depuis l'index ou le catalogue et publiez sans l'ouvrir.",
+  "row11_t": "Filtres Regex",
+  "row11_d": "Masquez les publications correspondant à vos propres règles d'expression régulière pour le nom, l'objet, le commentaire et le nom de fichier.",
+  "row12_t": "Horodatages relatifs",
+  "row12_d": "Affichez les temps relatifs comme « il y a 5 minutes » au lieu des timestamps complets, mis à jour en direct pendant votre lecture.",
+  "row13_t": "Navigation au clavier",
+  "row13_d": "Sautez entre les réponses avec J et K et naviguez dans les fils de discussion sans toucher la souris."
 }

@@ -108,5 +108,17 @@
   "w2_d": "Žádné účty, žádná telemetrie, žádná cloudečná služba. Vaše sledované vlákna, filtry a preference jsou uloženy výhradně na vašem zařízení.",
   "w2_t": "Nulový sběr dat",
   "w3_d": "Přepínání mezi 32 jazyky, které lze měnit v aplikaci a které jsou nezávislé na jazyku vašeho systému.",
-  "w3_t": "Plně lokalizováno"
+  "w3_t": "Plně lokalizováno",
+  "row8_t": "Boční panel",
+  "row8_d": "Boční panel s každou deskou pro přepínání jedním dotykem, s tématem odpovídajícím vašemu vzhledu a vždy dostupným jedním dotykem.",
+  "row9_t": "Galerie obrázků",
+  "row9_d": "Otevřete obrázky vlákna v plnoobrazovém prohlížeči a přejíchejte jimi v pořadí.",
+  "row10_t": "Odpověz bez otevírání",
+  "row10_d": "Reagujte na odpověď v vláknu přímo z indexu nebo katalogu a zveřejněte ji bez jeho otevření.",
+  "row11_t": "Filtry regulárních výrazů",
+  "row11_d": "Skrýte příspěvky, které odpovídají vašim pravidlům pro regulární výrazy podle názvu, předmětu, komentáře a názvu souboru.",
+  "row12_t": "Relativní časové razinky",
+  "row12_d": "Zobrazujte relativní časy, jako je 5 minut zpět, místo plných časových razítek, aktualizováno živě během čtení.",
+  "row13_t": "Navigace pomocí klávesnice",
+  "row13_d": "Přepínejte mezi odpověďmi pomocí kláves J a K a procházejte vlákny bez dotyku myši."
 }

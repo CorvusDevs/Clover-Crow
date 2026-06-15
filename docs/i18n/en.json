@@ -163,6 +163,54 @@
     "text": "A welcome sheet on first launch after every update shows what changed, with NEW pills on recently added settings.",
     "context": "description"
   },
+  "row8_t": {
+    "text": "Board Sidebar",
+    "context": "label"
+  },
+  "row8_d": {
+    "text": "A slide-out rail of every board for one-tap switching, themed to match your skin and always a tap away.",
+    "context": "description"
+  },
+  "row9_t": {
+    "text": "Image Gallery",
+    "context": "label"
+  },
+  "row9_d": {
+    "text": "Open a thread's images in a fullscreen viewer and swipe through every one in order.",
+    "context": "description"
+  },
+  "row10_t": {
+    "text": "Reply Without Opening",
+    "context": "label"
+  },
+  "row10_d": {
+    "text": "Hit reply on a thread straight from the index or catalog and post without opening it.",
+    "context": "description"
+  },
+  "row11_t": {
+    "text": "Regex Filters",
+    "context": "label"
+  },
+  "row11_d": {
+    "text": "Hide posts that match your own regular-expression rules across name, subject, comment, and filename.",
+    "context": "description"
+  },
+  "row12_t": {
+    "text": "Relative Timestamps",
+    "context": "label"
+  },
+  "row12_d": {
+    "text": "Show relative times like 5 minutes ago instead of full datestamps, updated live as you read.",
+    "context": "description"
+  },
+  "row13_t": {
+    "text": "Keyboard Navigation",
+    "context": "label"
+  },
+  "row13_d": {
+    "text": "Jump between replies with J and K and move through threads without touching the mouse.",
+    "context": "description"
+  },
   "sec_how": {
     "text": "How it works",
     "context": "description"

@@ -108,5 +108,17 @@
   "w2_d": "Brak kont, brak telemetrii, brak chmury. Twoje obserwowane wątki, filtry i preferencje są przechowywane wyłącznie na urządzeniu.",
   "w2_t": "Brak zbierania danych",
   "w3_d": "Przełączanie między 32 językami nieangielskimi jest dostępne w aplikacji, niezależnie od języka systemu.",
-  "w3_t": "Pełnioczęściowo zlokalizowany"
+  "w3_t": "Pełnioczęściowo zlokalizowany",
+  "row8_t": "Pasek boczny planszy",
+  "row8_d": "Przesuwana po bokach belka dla każdej tablicy, umożliwiająca przełączanie jednym dotknięciem, dopasowana do Twojego motywu i zawsze dostępna jednym kliknięciem.",
+  "row9_t": "Galeria obrazów",
+  "row9_d": "Otwórz zdjęcia wątku w pełnoekranowym podglądzie i przesuń przez wszystkie w kolejności.",
+  "row10_t": "Odpowiedz bez otwierania",
+  "row10_d": "Odpowiedz na wątek bezpośrednio z indeksu lub katalogu i opublikuj, nie otwierając go.",
+  "row11_t": "Filtre Regex",
+  "row11_d": "Ukryj wpisy, które pasują do Twoich własnych reguł wyrażeń regularnych dotyczących nazwy, tematu, komentarza i nazwy pliku.",
+  "row12_t": "Względne znaczniki czasu",
+  "row12_d": "Pokazuj względne czasy, np. 5 minut temu, zamiast pełnych znaczników daty, zaktualizowane na żywo podczas czytania.",
+  "row13_t": "Nawigacja klawiaturą",
+  "row13_d": "Przełączaj się między odpowiedziami za pomocą klawiszy J i K, a poruszaj się przez wątki bez dotykania myszy."
 }

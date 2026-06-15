@@ -108,5 +108,17 @@
   "w2_d": "Keine Konten, keine Telemetrie, keine Cloud: Ihre überwachten Threads, Filter und Einstellungen verbleiben vollständig auf Ihrem Gerät.",
   "w2_t": "Keine Datenerfassung",
   "w3_d": "Wechseln Sie in der App zwischen 32 nicht-englischen Sprachen, unabhängig von Ihrer Systemsprache.",
-  "w3_t": "Vollständig lokalisiert"
+  "w3_t": "Vollständig lokalisiert",
+  "row8_t": "Seitenleiste",
+  "row8_d": "Eine ausklappbare Leiste für jedes Brett zum Umschalten mit einem Tastendruck, passend zu Ihrem Skin und immer nur einen Klick entfernt.",
+  "row9_t": "Bildergalerie",
+  "row9_d": "Öffnen Sie die Bilder eines Threads in einem Vollbild-Betrachter und blättern Sie nacheinander durch alle.",
+  "row10_t": "Antwort ohne Öffnen",
+  "row10_d": "Reagieren Sie auf eine Antwort in einem Thread direkt aus dem Index oder Katalog und veröffentlichen Sie diese, ohne den Thread zu öffnen.",
+  "row11_t": "Regex-Filter",
+  "row11_d": "Verbergen Sie Beiträge, die Ihren eigenen regulären Ausdrucksregeln für Namen, Betreff, Kommentar und Dateinamen entsprechen.",
+  "row12_t": "Relativzeitstempel",
+  "row12_d": "Zeigen Sie relative Zeiten wie „vor 5 Minuten\" an, anstatt vollständige Zeitstempel, die sich live aktualisieren, während Sie lesen.",
+  "row13_t": "Tastatursteuerung",
+  "row13_d": "Wechseln Sie mit J und K zwischen den Antworten und navigieren Sie durch Threads, ohne die Maus zu berühren."
 }

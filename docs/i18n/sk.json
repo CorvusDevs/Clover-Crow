@@ -108,5 +108,17 @@
   "w2_d": "Žiadne účty, žiadna telemetria, žiadne cloudové služby. Vaše sledované vlákna, filtre a preferencie sú uložené výlučne na vašom zariadení.",
   "w2_t": "Žiadne zber dát",
   "w3_d": "Dôležité: obsahuje 32 jazykov, ktoré si môžete prepínať v aplikácii a ktoré sú nezávislé od jazyka vášho systému.",
-  "w3_t": "Plne lokalizované"
+  "w3_t": "Plne lokalizované",
+  "row8_t": "Bočná lišta",
+  "row8_d": "Posuvné bočné panel pre každú dosku, ktoré sa prispôsobí vášmu vzhľadu a je vždy na jedno kliknutie dosiahnuteľné.",
+  "row9_t": "Galeria obrázkov",
+  "row9_d": "Otvorte obrázky vlákna v plnoobrazovom zobrazení a preliehajte ich v poradí.",
+  "row10_t": "Odpoveď bez otvárania",
+  "row10_d": "Reagujte na odpoveď v vláke priamo z indexu alebo katalógu a zverejnite ju bez toho, aby ste ho otvorili.",
+  "row11_t": "Filtre regulárnych výrazov",
+  "row11_d": "Skryte príspravy, ktoré zodpovedajú vašim vlastným pravidlám regulárnych výrazov v názve, predmete, komentári a názve súboru.",
+  "row12_t": "Relatívne časové razinky",
+  "row12_d": "Zobrazujte relatívne časy, napríklad pred 5 minútami, namiesto plných časových pečiatok, aktualizované v reálnom čase pri čítaní.",
+  "row13_t": "Navigácia pomocou klávesnice",
+  "row13_d": "Preskakujte medzi odpoveďami pomocou klávesov J a K a prechádzajte témami bez toho, aby ste museli dotýkať myš."
 }
